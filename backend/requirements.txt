@@ -1,0 +1,75 @@
+# Core dependencies
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+python-multipart==0.0.17
+
+# Database
+sqlalchemy==2.0.36
+alembic==1.14.0
+asyncpg==0.30.0
+psycopg2-binary==2.9.10
+
+# Cache & Queue
+redis==5.2.1
+celery==5.4.0
+celery[redis]==5.4.0
+
+# Auth & Security
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+python-dotenv==1.0.1
+
+# HTTP client
+httpx==0.27.2
+aiohttp==3.11.10
+aiofiles==24.1.0
+
+# Resume Parsing - PDF
+PyMuPDF==1.24.14
+pdfplumber==0.11.4
+pytesseract==0.3.13
+Pillow==11.0.0
+
+# Resume Parsing - DOCX
+python-docx==1.1.2
+
+# NLP
+spacy==3.8.2
+en_core_web_sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl
+
+# Transformers / AI
+transformers==4.46.3
+torch==2.5.1
+sentence-transformers==3.3.1
+
+# Vector DB
+faiss-cpu==1.9.0
+
+# Google APIs
+google-api-python-client==2.154.0
+google-auth==2.36.0
+google-auth-httplib2==0.2.0
+google-auth-oauthlib==1.2.1
+
+# AWS
+boto3==1.35.71
+
+# Data processing
+pandas==2.2.3
+numpy==2.1.3
+pydantic==2.10.1
+pydantic-settings==2.6.1
+
+# Validation
+email-validator==2.2.0
+python-magic==0.4.27
+zipfile36==0.1.3
+
+# WebSocket
+websockets==13.1
+
+# Utilities
+langdetect==1.0.9
+phonenumbers==8.13.51
+dateparser==1.2.0
+requests==2.32.3
